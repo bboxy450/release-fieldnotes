@@ -39,3 +39,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [What a gain of 15 solved tasks leaves out](paired.html)
 
 [Did the intended release go live?](live-check.html)
+
+[Eight readers, one throughput number](streams.html)
