@@ -29,3 +29,7 @@ I checked 77 [LLM releases](https://github.com/simonw/llm/releases) from 0.38 ba
 Parse examples extracted from the final release text. Point authors to the exact fence and line before publishing. Count false alarms on intentional fragments separately.
 
 [Source and data](https://github.com/bboxy450/release-fieldnotes) · [Credits](https://github.com/bboxy450/release-fieldnotes/blob/main/ATTRIBUTION.md)
+
+## Another check
+
+[Which agent gets more tasks right per dollar?](harness-cost.html)
