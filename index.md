@@ -45,3 +45,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When can a twelve-attempt check finish early?](mixed.html)
 
 [Seven smoke tests, one language](coverage.html)
+
+[A new task can come from a familiar repository](holdout.html)
