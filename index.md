@@ -37,3 +37,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A threefold speedup that still loses the race](split-host.html)
 
 [What a gain of 15 solved tasks leaves out](paired.html)
+
+[Did the intended release go live?](live-check.html)
