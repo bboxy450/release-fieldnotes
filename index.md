@@ -35,3 +35,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Which agent gets more tasks right per dollar?](harness-cost.html)
 
 [A threefold speedup that still loses the race](split-host.html)
+
+[What a gain of 15 solved tasks leaves out](paired.html)
