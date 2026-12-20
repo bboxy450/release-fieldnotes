@@ -43,3 +43,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Eight readers, one throughput number](streams.html)
 
 [When can a twelve-attempt check finish early?](mixed.html)
+
+[Seven smoke tests, one language](coverage.html)
