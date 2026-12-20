@@ -1,0 +1,31 @@
+# Does the example survive copy and paste?
+
+**One indentation change fixed the Python example in [LLM 0.26a0](https://github.com/simonw/llm/releases/tag/0.26a0).** The same function inside the command-line example already parsed. That difference matters to a reader deciding which route to try first.
+
+## What failed
+
+The Python function’s docstring starts two spaces in. Its return statement starts four spaces in, with no new block to justify the extra indentation. Python rejected line 5.
+
+| Input | Python 3.12.14 parser |
+| --- | --- |
+| Original CLI function | Passed |
+| Original Python example | IndentationError on line 5 |
+| Python return aligned with docstring | Passed |
+| CLI return moved from one space to four | IndentationError on line 4 |
+
+## How much evidence is there?
+
+I checked 77 [LLM releases](https://github.com/simonw/llm/releases) from 0.38 back to 0.1. Three fenced Python examples matched. The two passing examples in 0.17 and 0.17a0 have identical hashes. That leaves **two distinct examples**. This small sample cannot estimate how often documentation fails.
+
+## Repeat the check
+
+1. Fetch the [release bodies](https://api.github.com/repos/simonw/llm/releases?per_page=100) for the [recorded tags](tags.txt). Normalize CRLF to LF. Release text can change.
+2. Select unindented triple-backtick blocks labeled exactly lowercase Python (`python`), allowing trailing spaces or tabs on fence lines. Preserve the code's final newline. Compare UTF-8 SHA-256 values with [the observations](observations.csv).
+3. Parse each body with Python’s `ast.parse`. For the paired check, split the first bash block of 0.26a0 with `shlex.split` and parse the argument after `--functions`. Repeat with only the return indentation changed as above. The CLI argument starts with a newline.
+4. Keep syntax separate from runtime behavior. I ran no downloaded code, installed no dependencies and made no model calls.
+
+## A release check worth trying
+
+Parse examples extracted from the final release text. Point authors to the exact fence and line before publishing. Count false alarms on intentional fragments separately.
+
+[Source and data](https://github.com/bboxy450/release-fieldnotes) · [Credits](https://github.com/bboxy450/release-fieldnotes/blob/main/ATTRIBUTION.md)
