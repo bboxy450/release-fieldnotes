@@ -30,6 +30,8 @@ Parse examples extracted from the final release text. Point authors to the exact
 
 [Source and data](https://github.com/bboxy450/release-fieldnotes) · [Credits](https://github.com/bboxy450/release-fieldnotes/blob/main/ATTRIBUTION.md)
 
-## Another check
+## More checks
 
 [Which agent gets more tasks right per dollar?](harness-cost.html)
+
+[A threefold speedup that still loses the race](split-host.html)
