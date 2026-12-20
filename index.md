@@ -41,3 +41,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Did the intended release go live?](live-check.html)
 
 [Eight readers, one throughput number](streams.html)
+
+[When can a twelve-attempt check finish early?](mixed.html)
