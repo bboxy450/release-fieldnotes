@@ -1,0 +1,7 @@
+case,lines,manifests,folders,task_files,ids_match,count_matches,unique,paths_match
+complete,23952,104,104,104,True,True,True,True
+one_MiB,10637,104,40,39,False,False,True,False
+drop_last,23951,104,104,104,True,False,True,False
+duplicate,23953,104,104,104,True,False,False,False
+replace_duplicate,23952,104,104,104,True,True,False,False
+replace_unique,23952,104,104,104,True,True,True,False
