@@ -91,3 +91,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When does an 18% peak gain clear a 40% target?](curve.html)
 
 [Which run reused more prompt tokens?](reuse.html)
+
+[A transpose that shape checks miss](strides.html)
