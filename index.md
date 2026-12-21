@@ -73,3 +73,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [How 104 tasks became 40](inventory.html)
 
 [When a real change disappears from a plot](panels.html)
+
+[Eight packets credited, zero audio samples played](playout.html)
