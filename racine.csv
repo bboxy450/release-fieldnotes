@@ -1,0 +1,11 @@
+left,right,left_n5,right_n5,collision
+C++,C#,c,c,1
+x != y,x == y,x y,x y,1
+x < y,x > y,x y,x y,1
+git -D,git -d,git d,git d,1
+file.rs,file/rs,file rs,file rs,1
+cache,no cache,cach,no cach,0
+enabled,not enabled,enabl,not enabl,0
+user_id,user id,user_id,user id,0
+v1.2,v1.3,v1 2,v1 3,0
+read,write,read,write,0
