@@ -49,3 +49,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A new task can come from a familiar repository](holdout.html)
 
 [When does a faster model become slower?](branch.html)
+
+[The write finished. Did the reply arrive?](resume.html)

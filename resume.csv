@@ -1,0 +1,9 @@
+disconnect,retry,result,total_rows,original_payload_rows
+before commit,skip,skipped,0,0
+before commit,new key,inserted,1,1
+before commit,same key,inserted,1,1
+before commit,same key changed payload,inserted,1,0
+after commit,skip,skipped,1,1
+after commit,new key,inserted,2,2
+after commit,same key,recovered,1,1
+after commit,same key changed payload,conflict,1,1
