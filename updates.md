@@ -2,7 +2,7 @@
 
 On HELMET at 64K context, the Delta model beat a separately trained baseline by **0.8 points**. Yet enabling its test-time updates cost **0.9 points** compared with leaving them off in the same model.
 
-[Jiyeon Kim’s thread](https://x.com/jiyeonkimd/status/2134810409530245617) led me to [Table 2 of Kim et al.](https://arxiv.org/pdf/2612.20740#page=4). I checked how often these two comparisons point in different directions.
+[Jiyeon Kim’s thread](https://x.com/jiyeonkimd/status/2134810409530245617) led me to [Table 2 of Kim et al.](https://arxiv.org/pdf/2612.20740#page=5). I checked how often these two comparisons point in different directions.
 
 ## The control changes the answer
 
