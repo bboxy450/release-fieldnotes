@@ -95,3 +95,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A transpose that shape checks miss](strides.html)
 
 [When should a nearby invitation appear?](nearby.html)
+
+[A longer file list can still miss two files](pathsets.html)

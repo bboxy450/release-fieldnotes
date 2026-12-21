@@ -1,0 +1,10 @@
+package,version,found_by,path
+torch,2.15.0,prefix_only,torch/_vendor/packaging/LICENSE
+torch,2.15.0,prefix_only,torch/_vendor/packaging/LICENSE.APACHE
+torch,2.15.0,prefix_only,torch/_vendor/packaging/LICENSE.BSD
+torch,2.15.0,prefix_only,torch/_vendor/quack/LICENSE
+numpy,2.5.5,metadata_only,numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING
+numpy,2.5.5,metadata_only,numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt
+numpy,2.5.5,prefix_only,numpy/_core/include/numpy/random/LICENSE.txt
+numpy,2.5.5,prefix_only,numpy/ma/LICENSE
+numpy,2.5.5,prefix_only,numpy/random/LICENSE.md
