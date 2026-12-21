@@ -59,3 +59,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Which kernel delivered 5.53×?](variants.html)
 
 [What got eight times faster?](units.html)
+
+[Did the update help?](updates.html)
