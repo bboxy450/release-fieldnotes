@@ -75,3 +75,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When a real change disappears from a plot](panels.html)
 
 [Eight packets credited, zero audio samples played](playout.html)
+
+[Three search results, one fact](spans.html)
