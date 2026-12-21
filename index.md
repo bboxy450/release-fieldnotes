@@ -71,3 +71,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Does the 4K winner hold up at 32K?](agreement.html)
 
 [How 104 tasks became 40](inventory.html)
+
+[When a real change disappears from a plot](panels.html)

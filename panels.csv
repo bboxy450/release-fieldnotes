@@ -1,0 +1,9 @@
+input,scale,shift,orders,exact_maps,exact_means,false_changes_at_zero
+paired,shared,0,1,1,1,0
+paired,shared,1,1,1,1,0
+paired,local,0,1,1,1,0
+paired,local,1,1,0,0,0
+permuted,shared,0,24,1,24,23
+permuted,shared,1,24,1,24,0
+permuted,local,0,24,1,24,23
+permuted,local,1,24,0,0,0
