@@ -97,3 +97,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When should a nearby invitation appear?](nearby.html)
 
 [A longer file list can still miss two files](pathsets.html)
+
+[Did all 32 rows make it back?](resumeids.html)
