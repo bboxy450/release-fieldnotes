@@ -89,3 +89,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [What happens if one dataset is missing?](omit.html)
 
 [When does an 18% peak gain clear a 40% target?](curve.html)
+
+[Which run reused more prompt tokens?](reuse.html)
