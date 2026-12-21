@@ -1,0 +1,17 @@
+columns,gap,rule,unmatched,unique,double,quadruple
+2,0,inclusive,0,9801,198,1
+2,0,half_open,0,10000,0,0
+2,1,inclusive,0,10000,0,0
+2,1,half_open,396,9604,0,0
+4,0,inclusive,0,9409,582,9
+4,0,half_open,0,10000,0,0
+4,1,inclusive,0,10000,0,0
+4,1,half_open,784,9216,0,0
+5,0,inclusive,0,9216,768,16
+5,0,half_open,0,10000,0,0
+5,1,inclusive,0,10000,0,0
+5,1,half_open,975,9025,0,0
+10,0,inclusive,0,8281,1638,81
+10,0,half_open,0,10000,0,0
+10,1,inclusive,0,10000,0,0
+10,1,half_open,1900,8100,0,0

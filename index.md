@@ -79,3 +79,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Three search results, one fact](spans.html)
 
 [Twelve perfect clicks can hide three different strategies](layout.html)
+
+[One point, four buttons](edges.html)
