@@ -1,0 +1,8 @@
+names_seen,target,bits_latest,bits_all,bits_uniform
+0,new,64.0,64.0,64
+1,repeat,0.5896,0.5896,64
+1,new,20.7642,20.7642,64
+2,repeat,6.7137,1.5893,64
+2,new,20.7642,20.7642,64
+4,repeat,9.7758,2.5887,64
+4,new,20.7642,20.7642,64
