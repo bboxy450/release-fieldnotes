@@ -85,3 +85,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A tenfold gap in one Chinchilla projection](compute.html)
 
 [Which camera views decide the ranking?](views.html)
+
+[What happens if one dataset is missing?](omit.html)
