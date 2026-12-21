@@ -131,3 +131,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [One predictable step can change which example scores better](spike.html)
 
 [How much does averaging decode rates matter?](rates.html)
+
+[How many tasks got all five grades?](grades.html)
