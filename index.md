@@ -109,3 +109,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A repeatable import can still lose a reply](reimport.html)
 
 [What if the goal and the clock agree?](stops.html)
+
+[A sentiment dip that reverses itself](taskmix.html)
