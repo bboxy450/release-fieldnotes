@@ -107,3 +107,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Three fine-tuning runs can share one warm-up](parents.html)
 
 [A repeatable import can still lose a reply](reimport.html)
+
+[What if the goal and the clock agree?](stops.html)
