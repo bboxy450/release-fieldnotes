@@ -141,3 +141,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Can counting duplicates pass a trace test?](copy-cues.html)
 
 [When four names start the same way](name-recall.html)
+
+[The last answer can hide a stale one](stale-recall.html)

@@ -1,0 +1,10 @@
+chunk,history,traces,wrong_traces,wrong_final,hidden_by_final,reference_errors
+1,AAA,220,0,0,0,0
+1,ABA,220,206,112,94,0
+1,ABC,220,216,160,56,0
+2,AAA,220,0,0,0,0
+2,ABA,220,204,112,92,0
+2,ABC,220,216,160,56,0
+4,AAA,220,0,0,0,0
+4,ABA,220,208,112,96,0
+4,ABC,220,208,160,48,0
