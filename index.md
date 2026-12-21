@@ -61,3 +61,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [What got eight times faster?](units.html)
 
 [Did the update help?](updates.html)
+
+[When a JSON repair earns the wrong reward](repair.html)
