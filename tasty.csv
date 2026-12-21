@@ -1,0 +1,4 @@
+family,leader,runner_up,mean_leader,mean_runner_up,plans_each,family_timeouts,recover_at_1,recover_at_0.5
+MLGym,Kimi K3,GPT-5.6 Sol,0.2271924820602124,0.20158143439073659,70,27,2,4
+AIRS-Bench,Muse Wonder,Muse Spark 1.2,0.48488345235186814,0.40950190419246324,85,36,7,13
+MLE-bench,GPT-5.6 Sol,Kimi K3,0.31028446635566087,0.29590665309860487,310,230,5,9
