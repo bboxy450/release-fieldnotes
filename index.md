@@ -125,3 +125,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A perfect fit can miss four out of sixteen matches](align.html)
 
 [A returning view can accept an old save](reload.html)
+
+[How a progress feed can skip a review request](cursor.html)

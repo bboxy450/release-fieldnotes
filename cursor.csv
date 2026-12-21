@@ -1,0 +1,11 @@
+policy,cut,orders,incomplete,missing,duplicate_deliveries
+maximum,0,24,0,0,0
+maximum,1,24,18,36,0
+maximum,2,24,20,32,0
+maximum,3,24,18,18,0
+maximum,4,24,0,0,0
+contiguous,0,24,0,0,0
+contiguous,1,24,0,0,18
+contiguous,2,24,0,0,32
+contiguous,3,24,0,0,36
+contiguous,4,24,0,0,0
