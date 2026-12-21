@@ -137,3 +137,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When a replay learns before feedback arrives](feedback-clock.html)
 
 [Eight rows, two workers](moments.html)
+
+[Can counting duplicates pass a trace test?](copy-cues.html)

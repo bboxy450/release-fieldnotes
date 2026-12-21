@@ -1,0 +1,5 @@
+trace,edit,cases,tp,fn,tn,fp,balanced_accuracy
+ABCDEFGH,copy_two,1680,3360,0,6720,3360,0.833333
+ABCDEFGH,swap,56,0,112,336,0,0.5
+AABBCCDD,copy_two,1248,2496,0,1536,5952,0.602564
+AABBCCDD,swap,48,96,0,0,288,0.5
