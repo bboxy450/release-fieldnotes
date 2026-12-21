@@ -47,3 +47,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Seven smoke tests, one language](coverage.html)
 
 [A new task can come from a familiar repository](holdout.html)
+
+[When does a faster model become slower?](branch.html)
