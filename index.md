@@ -55,3 +55,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When 50,257 rows pass the wrong test](vocab.html)
 
 [Did the speaker pause or did we lose audio?](silence.html)
+
+[Which kernel delivered 5.53×?](variants.html)
