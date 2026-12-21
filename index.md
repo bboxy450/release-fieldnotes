@@ -77,3 +77,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Eight packets credited, zero audio samples played](playout.html)
 
 [Three search results, one fact](spans.html)
+
+[Twelve perfect clicks can hide three different strategies](layout.html)
