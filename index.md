@@ -93,3 +93,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Which run reused more prompt tokens?](reuse.html)
 
 [A transpose that shape checks miss](strides.html)
+
+[When should a nearby invitation appear?](nearby.html)
