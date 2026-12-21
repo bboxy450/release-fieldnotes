@@ -133,3 +133,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [How much does averaging decode rates matter?](rates.html)
 
 [How many tasks got all five grades?](grades.html)
+
+[When a replay learns before feedback arrives](feedback-clock.html)

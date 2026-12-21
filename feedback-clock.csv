@@ -1,0 +1,5 @@
+schedule,orders,min_correct,max_correct,early_reads_total,next_batch_correct_per_order
+immediate,20,4,4,0,6
+month_end,20,0,0,0,6
+backdated,20,4,4,80,6
+frozen,20,0,0,0,0
