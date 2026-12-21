@@ -121,3 +121,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [What one extra solved run can hide](vote.html)
 
 [Same number of forced stops, different questions](nemo.html)
+
+[A perfect fit can miss four out of sixteen matches](align.html)
