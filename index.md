@@ -83,3 +83,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [One point, four buttons](edges.html)
 
 [A tenfold gap in one Chinchilla projection](compute.html)
+
+[Which camera views decide the ranking?](views.html)
