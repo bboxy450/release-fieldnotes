@@ -101,3 +101,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Did all 32 rows make it back?](resumeids.html)
 
 [What did the bracket warm-up save?](brackets.html)
+
+[Does a mixed workload clear 1.5×?](mixratio.html)
