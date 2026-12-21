@@ -117,3 +117,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [How many recovered timeouts could change a TastyBench lead?](tasty.html)
 
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
+
+[What one extra solved run can hide](vote.html)
