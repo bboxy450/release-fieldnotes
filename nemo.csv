@@ -1,0 +1,7 @@
+arm,reference,correct_only_arm,correct_only_reference,exact_p,forced_removed,forced_added
+mx1,mx0,13,2,0.007385,12,6
+mx1_pf,mx0,14,7,0.189247,13,6
+mx1,mx2,10,3,0.092285,11,5
+mx1_pf,mx2,10,7,0.629059,13,6
+mx1_pf,mx1,5,9,0.42395,9,8
+mx2,mx0,5,1,0.21875,3,3

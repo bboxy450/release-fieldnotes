@@ -119,3 +119,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
 
 [What one extra solved run can hide](vote.html)
+
+[Same number of forced stops, different questions](nemo.html)
