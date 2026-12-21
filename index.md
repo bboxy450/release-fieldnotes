@@ -81,3 +81,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Twelve perfect clicks can hide three different strategies](layout.html)
 
 [One point, four buttons](edges.html)
+
+[A tenfold gap in one Chinchilla projection](compute.html)
