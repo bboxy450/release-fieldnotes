@@ -63,3 +63,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Did the update help?](updates.html)
 
 [When a JSON repair earns the wrong reward](repair.html)
+
+[Two histories, one total, different answers](prefix.html)
