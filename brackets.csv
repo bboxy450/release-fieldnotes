@@ -1,0 +1,5 @@
+category,warm63,base84,base63,mean_delta_omitting_category_vs_base84
+Reading comprehension,59.1,60,58.2,0.700
+Science QA,64.5,64.3,62.8,0.333
+Commonsense reasoning,64.4,64.9,63.5,0.567
+Language modeling,61.1,58.7,58.6,-0.400
