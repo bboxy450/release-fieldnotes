@@ -67,3 +67,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Two histories, one total, different answers](prefix.html)
 
 [When “Thanks” is a task](receipts.html)
+
+[Does the 4K winner hold up at 32K?](agreement.html)

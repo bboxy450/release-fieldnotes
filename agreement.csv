@@ -1,0 +1,7 @@
+context_k,iterations,standard,late_N5,Poisson,highest,gap_from_4k_choice_pp
+4,2,89.5,90.7,94.5,Poisson,0.0
+4,10,94.7,94.0,95.9,Poisson,0.0
+16,2,87.8,89.0,91.7,Poisson,0.0
+16,10,93.7,91.9,93.0,standard,0.7
+32,2,86.8,88.5,88.1,late_N5,0.4
+32,10,92.3,91.2,89.2,standard,3.1
