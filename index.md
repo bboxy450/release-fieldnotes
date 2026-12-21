@@ -53,3 +53,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [The write finished. Did the reply arrive?](resume.html)
 
 [When 50,257 rows pass the wrong test](vocab.html)
+
+[Did the speaker pause or did we lose audio?](silence.html)
