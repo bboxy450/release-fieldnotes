@@ -1,0 +1,4 @@
+device,mean,min,max,possible_triples,equal_tokens_low,equal_tokens_high,max_percent_shortfall
+M5 Max,1353,1172,1482,9351,1336.0574,1345.0786,1.2522
+S26 Ultra,178,164,190,94,177.2048,177.608,0.4468
+flat,100,100,100,1,100.0,100.0,0.0

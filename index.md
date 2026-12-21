@@ -129,3 +129,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [How a progress feed can skip a review request](cursor.html)
 
 [One predictable step can change which example scores better](spike.html)
+
+[How much does averaging decode rates matter?](rates.html)
