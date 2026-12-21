@@ -65,3 +65,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When a JSON repair earns the wrong reward](repair.html)
 
 [Two histories, one total, different answers](prefix.html)
+
+[When “Thanks” is a task](receipts.html)
