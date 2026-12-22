@@ -159,3 +159,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When is a Pages build ready to check?](build-window.html)
 
 [What does first place mean for Goose?](goose-ranks.html)
+
+[Which passes fit in 64,000 tokens?](token-window.html)
