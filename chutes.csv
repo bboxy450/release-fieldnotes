@@ -1,0 +1,3 @@
+selection,windows,uncached_p10,uncached_median,uncached_p90,at_most_half_hourly_estimate,at_least_double_hourly_estimate
+ten_measured,11874,18016.5,94374.5,220248.5,5094,290
+ten_arrivals_all_measured,11366,17839,93825.5,219796,4927,254

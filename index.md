@@ -167,3 +167,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Does the memory advantage depend on one task?](fwem.html)
 
 [When a token limit splits a character](token-cuts.html)
+
+[Ten requests can hide a twelvefold difference in work](chutes.html)
