@@ -205,3 +205,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Does the ranking survive a different learning rate?](sparse-sweep.html)
 
 [Two parts, right dimensions, wrong colors](part-colors.html)
+
+[Did the estimate converge or did the budget run out?](sampling-cap.html)
