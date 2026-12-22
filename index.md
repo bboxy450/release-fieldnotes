@@ -169,3 +169,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When a token limit splits a character](token-cuts.html)
 
 [Ten requests can hide a twelvefold difference in work](chutes.html)
+
+[Which layer gets its precision back?](restore.html)
