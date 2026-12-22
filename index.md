@@ -207,3 +207,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Two parts, right dimensions, wrong colors](part-colors.html)
 
 [Did the estimate converge or did the budget run out?](sampling-cap.html)
+
+[Same score, eight different verdicts](anchor-flips.html)
