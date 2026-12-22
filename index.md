@@ -211,3 +211,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Same score, eight different verdicts](anchor-flips.html)
 
 [Two files, one skill name, one repository](skill-identity.html)
+
+[Which speedup saves more time?](prefill-seconds.html)
