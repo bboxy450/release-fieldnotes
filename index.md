@@ -132,6 +132,8 @@ Parse examples extracted from the final release text. Point authors to the exact
 
 [One difficult step, two different rankings](one-jump.html)
 
+[A gain of 30 passes hides 186 disagreements](dolphin-pairs.html)
+
 [How many recovered timeouts could change a TastyBench lead?](tasty.html)
 
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
