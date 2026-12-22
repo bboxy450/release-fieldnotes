@@ -1,0 +1,41 @@
+condition,query,first,second,stable_hit,substring_hit,field_hit
+plain,C++,C++,C#,1,1,1
+plain,C++,C#,C++,0,1,1
+cross-reference,C++,C++,C#,1,1,1
+cross-reference,C++,C#,C++,0,0,1
+plain,C#,C#,C++,1,1,1
+plain,C#,C++,C#,0,1,1
+cross-reference,C#,C#,C++,1,1,1
+cross-reference,C#,C++,C#,0,0,1
+plain,x != y,x != y,x == y,1,1,1
+plain,x != y,x == y,x != y,0,1,1
+cross-reference,x != y,x != y,x == y,1,1,1
+cross-reference,x != y,x == y,x != y,0,0,1
+plain,x == y,x == y,x != y,1,1,1
+plain,x == y,x != y,x == y,0,1,1
+cross-reference,x == y,x == y,x != y,1,1,1
+cross-reference,x == y,x != y,x == y,0,0,1
+plain,x < y,x < y,x > y,1,1,1
+plain,x < y,x > y,x < y,0,1,1
+cross-reference,x < y,x < y,x > y,1,1,1
+cross-reference,x < y,x > y,x < y,0,0,1
+plain,x > y,x > y,x < y,1,1,1
+plain,x > y,x < y,x > y,0,1,1
+cross-reference,x > y,x > y,x < y,1,1,1
+cross-reference,x > y,x < y,x > y,0,0,1
+plain,git -D,git -D,git -d,1,1,1
+plain,git -D,git -d,git -D,0,1,1
+cross-reference,git -D,git -D,git -d,1,1,1
+cross-reference,git -D,git -d,git -D,0,0,1
+plain,git -d,git -d,git -D,1,1,1
+plain,git -d,git -D,git -d,0,1,1
+cross-reference,git -d,git -d,git -D,1,1,1
+cross-reference,git -d,git -D,git -d,0,0,1
+plain,file.rs,file.rs,file/rs,1,1,1
+plain,file.rs,file/rs,file.rs,0,1,1
+cross-reference,file.rs,file.rs,file/rs,1,1,1
+cross-reference,file.rs,file/rs,file.rs,0,0,1
+plain,file/rs,file/rs,file.rs,1,1,1
+plain,file/rs,file.rs,file/rs,0,1,1
+cross-reference,file/rs,file/rs,file.rs,1,1,1
+cross-reference,file/rs,file.rs,file/rs,0,0,1

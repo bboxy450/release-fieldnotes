@@ -114,6 +114,8 @@ Parse examples extracted from the final release text. Point authors to the exact
 
 [When C++ and C# both become c](racine.html)
 
+[When both pages mention C++](ties.html)
+
 [How many recovered timeouts could change a TastyBench lead?](tasty.html)
 
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
