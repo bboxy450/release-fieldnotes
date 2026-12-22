@@ -147,3 +147,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A complete tool call can belong to a failed message](tool-stream.html)
 
 [Sixty screenshots can miss a one-frame glitch](frame-offsets.html)
+
+[The average survived a bad join](paired-ids.html)
