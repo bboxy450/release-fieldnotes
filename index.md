@@ -153,3 +153,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Six views missed 216 deletions](occlusion.html)
 
 [A faster candidate can look slower](timing-order.html)
+
+[Sorted events, wrong final state](event-ties.html)

@@ -1,0 +1,6 @@
+cut,cases,order_errors,final_errors,weak_rejections,stable_errors
+1,1792,1344,96,0,0
+2,1792,1344,192,0,0
+3,1792,1344,320,0,0
+4,1792,1344,480,0,0
+5,1792,1344,672,0,0
