@@ -1,0 +1,6 @@
+order,flat,linear,quadratic,cubic,first_run_penalty
+AAAABBBB,0.0,4.0,28.0,178.0,-3.0
+ABABABAB,0.0,1.0,7.0,52.0,-3.0
+ABBAABBA,0.0,0.0,-2.0,-21.0,-3.0
+ABBABAAB,0.0,0.0,0.0,12.0,-3.0
+BAABABBA,0.0,0.0,0.0,-12.0,3.0
