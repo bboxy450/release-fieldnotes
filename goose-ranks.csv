@@ -1,0 +1,8 @@
+model,effort,rank,sharing_rank,peers,goose_macro,best_macro,higher_scores,infra_excluded,scored
+Qwen4 35B-A3B,high,1,18,25,0.5854,0.6186,8,0,585
+Flint,default,1,8,25,0.2673,0.2931,4,2,585
+DeepSeek-V4.1-Flash,high,21,5,25,0.6546,0.7391,18,2,585
+DeepSeek-V4.1-Flash,low,1,15,25,0.6883,0.7165,7,0,585
+Inkling 2 Mini,max,11,8,25,0.4388,0.4831,10,1,585
+GLM-5.3-Flash,high,1,4,25,0.6772,0.7045,2,3,585
+GLM-5.3-Flash,low,13,11,25,0.5564,0.6168,15,0,585
