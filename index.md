@@ -215,3 +215,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Which speedup saves more time?](prefill-seconds.html)
 
 [When one more pass beats five](episode-weights.html)
+
+[Where does the 46% depth improvement apply?](mage-coverage.html)
