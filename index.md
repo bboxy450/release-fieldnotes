@@ -155,3 +155,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A faster candidate can look slower](timing-order.html)
 
 [Sorted events, wrong final state](event-ties.html)
+
+[When is a Pages build ready to check?](build-window.html)
