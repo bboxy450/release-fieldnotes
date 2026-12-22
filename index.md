@@ -175,3 +175,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Same mismatch count, different weights](adapter-return.html)
 
 [A theme switch can change glyphs without moving text](theme-spacing.html)
+
+[Could five sessions contain every listed source?](session-coverage.html)
