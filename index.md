@@ -209,3 +209,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Did the estimate converge or did the budget run out?](sampling-cap.html)
 
 [Same score, eight different verdicts](anchor-flips.html)
+
+[Two files, one skill name, one repository](skill-identity.html)
