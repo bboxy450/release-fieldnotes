@@ -122,6 +122,8 @@ Parse examples extracted from the final release text. Point authors to the exact
 
 [Theme switches and cached glyphs](themes.html)
 
+[What the CIFAR-10 clock includes](cifar-clock.html)
+
 [How many recovered timeouts could change a TastyBench lead?](tasty.html)
 
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
