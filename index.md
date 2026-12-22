@@ -124,6 +124,8 @@ Parse examples extracted from the final release text. Point authors to the exact
 
 [What the CIFAR-10 clock includes](cifar-clock.html)
 
+[Slower on every input, faster on average](input-mix.html)
+
 [How many recovered timeouts could change a TastyBench lead?](tasty.html)
 
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
