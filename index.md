@@ -177,3 +177,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [A theme switch can change glyphs without moving text](theme-spacing.html)
 
 [Could five sessions contain every listed source?](session-coverage.html)
+
+[How much memory fits in one session?](session-budget.html)
