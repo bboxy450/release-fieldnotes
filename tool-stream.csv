@@ -1,0 +1,13 @@
+ending,complete_blocks,prefixes,eager_wrong,buffered_wrong
+tool_use,1,6,2,0
+tool_use,2,9,5,0
+tool_use,3,12,8,0
+schema_enforcement_failed,1,8,5,0
+schema_enforcement_failed,2,11,8,0
+schema_enforcement_failed,3,14,11,0
+max_tokens,1,8,5,0
+max_tokens,2,11,8,0
+max_tokens,3,14,11,0
+disconnect,1,6,3,0
+disconnect,2,9,6,0
+disconnect,3,12,9,0

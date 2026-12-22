@@ -143,3 +143,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [When four names start the same way](name-recall.html)
 
 [The last answer can hide a stale one](stale-recall.html)
+
+[A complete tool call can belong to a failed message](tool-stream.html)
