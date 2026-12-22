@@ -1,0 +1,9 @@
+fixture,encoding,bytes,tokens,bytes_at_128,valid_utf8_at_128,invalid_cuts_1_to_128
+english,cl100k_base,2496,512,624,1,0
+english,o200k_base,2496,512,624,1,0
+japanese,cl100k_base,4288,1152,474,0,8
+japanese,o200k_base,4288,896,609,1,0
+code,cl100k_base,1984,640,401,1,0
+code,o200k_base,1984,640,401,1,0
+emoji,cl100k_base,1216,832,188,0,70
+emoji,o200k_base,1216,640,243,1,52
