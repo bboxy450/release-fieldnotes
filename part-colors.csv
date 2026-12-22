@@ -1,0 +1,4 @@
+case,x,y,z,triangles,unit,left,right,reader_visuals
+plain,20,6,4,24,unspecified,none,none,0
+assigned,20,6,4,24,millimeter,#FF0000,#0000FF,0
+swapped,20,6,4,24,millimeter,#0000FF,#FF0000,0

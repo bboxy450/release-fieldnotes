@@ -181,3 +181,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [How much memory fits in one session?](session-budget.html)
 
 [Does the ranking survive a different learning rate?](sparse-sweep.html)
+
+[Two parts, right dimensions, wrong colors](part-colors.html)
