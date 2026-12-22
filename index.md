@@ -179,3 +179,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Could five sessions contain every listed source?](session-coverage.html)
 
 [How much memory fits in one session?](session-budget.html)
+
+[Does the ranking survive a different learning rate?](sparse-sweep.html)

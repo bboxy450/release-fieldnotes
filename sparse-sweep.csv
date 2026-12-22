@@ -1,0 +1,3 @@
+sparsity_pct,active_m,relative_nonzero_flops,relative_dense_flops,relative_center_lr,lower_ppl_pairs,min_dense_minus_sparse,max_dense_minus_sparse
+75,480,0.25,1,4,9,0.01,0.6
+87.5,240,0.125,1,8,0,-0.92,-0.47
