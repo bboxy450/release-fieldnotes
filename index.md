@@ -120,6 +120,8 @@ Parse examples extracted from the final release text. Point authors to the exact
 
 [How splitting a line changes glyph selection](glyphs.html)
 
+[Theme switches and cached glyphs](themes.html)
+
 [How many recovered timeouts could change a TastyBench lead?](tasty.html)
 
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
