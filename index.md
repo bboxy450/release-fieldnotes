@@ -173,3 +173,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Which layer gets its precision back?](restore.html)
 
 [Same mismatch count, different weights](adapter-return.html)
+
+[A theme switch can change glyphs without moving text](theme-spacing.html)
