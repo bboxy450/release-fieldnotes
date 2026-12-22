@@ -128,6 +128,8 @@ Parse examples extracted from the final release text. Point authors to the exact
 
 [How early is checkpoint three?](checkpoint-budget.html)
 
+[Fifteen training schedules, eleven token totals](epochs.html)
+
 [How many recovered timeouts could change a TastyBench lead?](tasty.html)
 
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
