@@ -134,6 +134,8 @@ Parse examples extracted from the final release text. Point authors to the exact
 
 [A gain of 30 passes hides 186 disagreements](dolphin-pairs.html)
 
+[What a missing search call tells us](riley-search.html)
+
 [How many recovered timeouts could change a TastyBench lead?](tasty.html)
 
 [Five more steps make the result less sensitive to missing seeds](seeds.html)
