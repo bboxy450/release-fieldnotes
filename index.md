@@ -161,3 +161,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [What does first place mean for Goose?](goose-ranks.html)
 
 [Which passes fit in 64,000 tokens?](token-window.html)
+
+[How often does a short output mean a short run?](trial-time.html)

@@ -1,0 +1,5 @@
+model,effort,scored,passes,unknown_on_pass,both,only_64k,only_300s,neither,only_180s,only_600s
+deepseek-ai/DeepSeek-V4.1-Flash,high,14625,9816,1,2322,2414,7,5072,0,361
+deepseek-ai/DeepSeek-V4.1-Flash,low,14625,9658,0,2744,3706,10,3198,0,307
+zai-org/GLM-5.3-Flash,high,14625,9113,1,1936,5373,0,1803,0,22
+zai-org/GLM-5.3-Flash,low,14625,8075,0,2230,5416,0,429,0,7
