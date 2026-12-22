@@ -219,3 +219,5 @@ Parse examples extracted from the final release text. Point authors to the exact
 [Where does the 46% depth improvement apply?](mage-coverage.html)
 
 [Which question comes back first?](pending-after-reopen.html)
+
+[Which model keeps enough of the old skill?](retention-floor.html)
